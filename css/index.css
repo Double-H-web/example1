@@ -10,7 +10,6 @@ main {
   display: grid;
   grid-template-columns: 3fr 1fr;
   justify-items: center;
-  margin-top: 2em;
   background-color: #D8BB91;
 }
 
@@ -71,6 +70,7 @@ ul li a:hover {
     display: flex;
     flex-direction: column;
     line-height: 1.6;
+    border: double #9b6448;
 }
 
 #block1 p, #block2 p, #block3 p {
